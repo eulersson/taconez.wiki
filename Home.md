@@ -1,3 +1,46 @@
-Welcome to the anesowa wiki!
+# Wiki
 
-![ppp](python-debug-file.png)
+This project is composed of various pieces:
+
+| Module               | Purpose                                                                                                            |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| Sound Detector       | Discriminate and pick up specific sounds using AI.                                                                 |
+| Playback Distributor | Route the detected sound and bounce it back from multiple speakers on multiple locations.                          |
+| Sound Player         | Play any given sound when told by the distributor.                                                                 |
+| Journal Web App      | Visualize the sound occurrences. Useful to have an objective overview. If case gets to lawyers it might be useful. |
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/eulersson/anesowa/raw/main/docs/images/anesowa.drawio.dark.svg">
+    <img alt="Architecture Diagram" src="https://github.com/eulersson/anesowa/raw/main/docs/images/anesowa.drawio.light.svg">
+  </picture>
+</p>
+
+Access the wiki page for each module under:
+
+- [Sound Detector](sound-detector)
+- [Sound Player](sound-player)
+- [Playback Distributor](playback-distributor)
+
+If you are only interested in the provisioning and deployment of the architecture:
+
+| Document                                                 | Explains How To...                                                                                            |
+| -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| [Provisioning & Deployment](provisioning-and-deployment) | Flash a new card, plug into a Raspberry Pi and provision it as **master** or **slave** and deploy the project |
+| [Raspberry Pi Sound Setup](rpi-sound-setup)              | Connect multiple Bluetooth speakers, create a combined sink of various speakers, set up microphone.           |
+
+Further information on how to get a development environment and how the issues of
+running container sound on the host (be it a MacBook or a Raspberry Pi):
+
+| Document                                         | Explains How To...                                                                                                                                            |
+| ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Docker Container Sound](docker-container-sound) | Offer host audio I/O to the container through PulseAudio's TCP interface.                                                                                     |
+| [Development Workflow](development-workflow)     | Develop the application container on a non-Pi host with keeping the LSP IDE features and still be able to use the microphone and speakers through PulseAudio. |
+
+Other documentation:
+
+| Document                                      | Explains How To...                                                                                      |
+| --------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| [Stack Recipes](stack-recipes)                | Run hello worlds, proof of concepts and basic examples with the stack tools: InfluxDB, NFS and Ansible. |
+| [AI: Transfer Learning](ai-transfer-learning) | Repurpose an already trained classification neural network to classify specific sounds.                 |
+| [Maintenance Notes](maintenance-notes)        | Keep the project up to date with the latest security and functional updates.                            |
