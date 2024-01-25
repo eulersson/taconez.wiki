@@ -18,9 +18,9 @@ This is a diagram of how they intercomunicate:
 
 Access the wiki page for each module under:
 
-- [Sound Detector](../../sound-detector)
-- [Sound Player](../../sound-player)
-- [Playback Distributor](../../playback-distributor)
+- [Sound Detector](../sound-detector)
+- [Sound Player](../sound-player)
+- [Playback Distributor](../playback-distributor)
 
 If you are only interested in the provisioning and deployment of the architecture:
 
@@ -42,4 +42,4 @@ Other documentation:
 | Document                                          | Explains How To...                                                                                      |
 | ------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
 | [Stack Recipes](5.-Stack-Recipes)                 | Run hello worlds, proof of concepts and basic examples with the stack tools: InfluxDB, NFS and Ansible. |
-| [AI: Transfer Learning](6.-AI:-Transfer-Learning) | Repurpose an already trained classification neural network to classify specific sounds.                 |
+| [AI: Transfer Learning](6.-AI-Transfer-Learning) | Repurpose an already trained classification neural network to classify specific sounds.                 |
