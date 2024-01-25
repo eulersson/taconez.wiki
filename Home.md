@@ -1,5 +1,3 @@
-# Wiki
-
 This project is composed of various pieces:
 
 | Module               | Purpose                                                                                                            |
@@ -8,6 +6,8 @@ This project is composed of various pieces:
 | Playback Distributor | Route the detected sound and bounce it back from multiple speakers on multiple locations.                          |
 | Sound Player         | Play any given sound when told by the distributor.                                                                 |
 | Journal Web App      | Visualize the sound occurrences. Useful to have an objective overview. If case gets to lawyers it might be useful. |
+
+This is a diagram of how they intercomunicate:
 
 <p align="center">
   <picture>

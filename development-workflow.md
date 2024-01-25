@@ -1,5 +1,3 @@
-# Development Workflow
-
 Depending on the module you are working on the workflow might differ due to the nature
 of their language and environment but in any of them you have three choices: (1) using
 your workstation, (2) using the Raspberry Pi or (3) using containers on workstation
@@ -22,7 +20,7 @@ This guide is written considering the NFS host is a macOS machine. If you are on
 is way easier since it's not the Apple opinionated stuff, and you should search for the
 equivalent commands and syntaxes. If I ever set it up on a Linux I will do it myself.
 
-## Local Development No-Pi Workflow
+# Local Development No-Pi Workflow
 
 You don't need the Pi to develop locally.
 
@@ -64,7 +62,7 @@ $ ./sound-detector/docker/run-dev.sh sh
 (inside container) $ python sound_detector.py
 ```
 
-## Network Volume Approach Overview
+# Network Volume Approach Overview
 
 A volume could be bound on the host machine (macOS) and Raspberry Pi could mount it with
 NFS or SMB. When outside the home LAN then an OpenVPN solution should be set up which is
@@ -85,7 +83,7 @@ I also evaluated other workflows such as `lsyncd`, `distant` and `distant.nvim` 
 had caveats. I explain why I discarded them in
 [Discarded Tools](4-development-workflow#discarded-tools-for-remote-development).
 
-## Create a Sharing User & Group on the maOS Host
+# Create a Sharing User & Group on the maOS Host
 
 When mounting NFS shares we want a specific user **remotedevuser** with a specific
 **remotedevgroup** group to be used when writing on that share from the client. That
@@ -122,7 +120,7 @@ Sources:
 - [Why can't I use my newly created user with chown?](https://superuser.com/a/923843)
 - [dscl Manual](https://www.unix.com/man-page/osx/1/dscl/)
 
-## Change Project Folder Permissions on the macOS Host
+# Change Project Folder Permissions on the macOS Host
 
 Change the owning group of the `/Users/eulersson/Devel/anesowa` project folder from
 `eulersson:eulersson` to `eulersson:remotedevgroup` so all users from **remotedevgroup**
@@ -136,7 +134,7 @@ sudo chown -R eulersson:remotedevgroup /Users/eulersson/Devel/anesowa
 sudo chmod -R g+w /Users/eulersson/Devel/anesowa
 ```
 
-## Set NFS Share on the macOS Host
+# Set NFS Share on the macOS Host
 
 We will now export the project folder as an NFS share.
 
@@ -169,7 +167,7 @@ Sources:
 
 - [exports Manual](https://ss64.com/osx/export.html)
 
-## Mounting the NFS Share from the Raspberry Pi
+# Mounting the NFS Share from the Raspberry Pi
 
 Then on the Raspberry Pi mount the volume (`192.168.1.22` is the IP of the MacBook that
 runs the NFS service):
@@ -190,9 +188,9 @@ anesowa@raspberrypi $:~ umount /mnt/nfs/anesowa --lazy
 
 And stop exporting it from the server by removing the line we added on `/etc/exports`.
 
-## Discarded Tools for Remote Development
+# Discarded Tools for Remote Development
 
-### Discarded Alternative 1: lsyncd
+## Discarded Alternative 1: lsyncd
 
 Lsyncd (Live Syncing Daemon) synchronizes local directories with remote targets.
 
@@ -211,7 +209,7 @@ I discarded it because the mantainer himself said it is not reliable on macOS:
 >
 > Source: https://github.com/lsyncd/lsyncd/issues/204#issuecomment-1794164518
 
-### Discarded Alternative 2: Distant + distant.nvim
+## Discarded Alternative 2: Distant + distant.nvim
 
 - https://distant.dev/
 - https://distant.dev/editors/neovim/installation/
