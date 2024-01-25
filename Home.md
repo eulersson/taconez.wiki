@@ -18,9 +18,9 @@ This is a diagram of how they intercomunicate:
 
 Access the wiki page for each module under:
 
-- [Sound Detector](../sound-detector)
-- [Sound Player](../sound-player)
-- [Playback Distributor](../playback-distributor)
+- [Sound Detector](../sound-detector/README.md)
+- [Sound Player](../sound-player/README.md)
+- [Playback Distributor](../playback-distributor/README.md)
 
 If you are only interested in the provisioning and deployment of the architecture:
 
