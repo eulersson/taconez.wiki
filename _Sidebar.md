@@ -1,7 +1,0 @@
-1. [Provisioning & Deployment](provisioning-and-deployment)
-2. [Raspberry Pi Sound & Multiple Bluetooth Speaker Setup](rpi-sound-setup)
-3. [Docker Container Sound](docker-container-sound)
-4. [Development Workflow](development-workflow)
-5. [Stack Recipes](stack-recipes)
-6. [AI: Transfer Learning](ai-transfer-learning)
-7. [Maintenance Notes](maintenance-notes)
