@@ -16,12 +16,6 @@ This is a diagram of how they intercomunicate:
   </picture>
 </p>
 
-Access the wiki page for each module under:
-
-- [Sound Detector](../sound-detector/README.md)
-- [Sound Player](../sound-player/README.md)
-- [Playback Distributor](../playback-distributor/README.md)
-
 If you are only interested in the provisioning and deployment of the architecture:
 
 | Document                                                                             | Explains How To...                                                                                            |
@@ -39,7 +33,7 @@ running container sound on the host (be it a MacBook or a Raspberry Pi):
 
 Other documentation:
 
-| Document                                          | Explains How To...                                                                                      |
-| ------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
-| [Stack Recipes](5.-Stack-Recipes)                 | Run hello worlds, proof of concepts and basic examples with the stack tools: InfluxDB, NFS and Ansible. |
+| Document                                         | Explains How To...                                                                                      |
+| ------------------------------------------------ | ------------------------------------------------------------------------------------------------------- |
+| [Stack Recipes](5.-Stack-Recipes)                | Run hello worlds, proof of concepts and basic examples with the stack tools: InfluxDB, NFS and Ansible. |
 | [AI: Transfer Learning](6.-AI-Transfer-Learning) | Repurpose an already trained classification neural network to classify specific sounds.                 |
