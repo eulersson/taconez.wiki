@@ -11,8 +11,8 @@ This is a diagram of how they intercomunicate:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/eulersson/anesowa/raw/main/docs/images/anesowa.drawio.dark.svg">
-    <img alt="Architecture Diagram" src="https://github.com/eulersson/anesowa/raw/main/docs/images/anesowa.drawio.light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/eulersson/taconez/raw/main/docs/images/taconez.drawio.dark.svg">
+    <img alt="Architecture Diagram" src="https://github.com/eulersson/taconez/raw/main/docs/images/taconez.drawio.light.svg">
   </picture>
 </p>
 
