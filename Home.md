@@ -1,3 +1,5 @@
+To see the progress development check out its [GitHub Project](https://github.com/users/eulersson/projects/6).
+
 This project is composed of various pieces:
 
 | Module               | Purpose                                                                                                            |
