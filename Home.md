@@ -39,3 +39,4 @@ Other documentation:
 | ------------------------------------------------ | ------------------------------------------------------------------------------------------------------- |
 | [Stack Recipes](5.-Stack-Recipes)                | Run hello worlds, proof of concepts and basic examples with the stack tools: InfluxDB, NFS and Ansible. |
 | [AI: Transfer Learning](6.-AI-Transfer-Learning) | Repurpose an already trained classification neural network to classify specific sounds.                 |
+| [Modes of Operation](7.-Modes-of-Operation)      | Explains the various ways in which the inference (prediction) can be run.                               |
